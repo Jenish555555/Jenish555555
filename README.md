@@ -50,7 +50,7 @@ Feel free to connect with me:
 
 - 🐙 **GitHub:** https://github.com/Jenish555555  
 - 💼 **LinkedIn:** https://www.linkedin.com/in/jenish-tamang  
-- 📧 **Email:** jenishlama5595@example.com  
+- 📧 **Email:** jenishlama5595@gmail.com  
 - 🌐 **Portfolio (Coming Soon)**
 
 ---
