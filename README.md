@@ -1,16 +1,59 @@
-## Hi there 👋
+## Hi there 👋 I'm Jenish Tamang
 
-<!--
-**Jenish555555/Jenish555555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Web Developer | Programming Student | Tech Enthusiast
 
-Here are some ideas to get you started:
+I am passionate about **web development and programming**.  
+I enjoy building clean, responsive websites and continuously improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🌱 Currently learning **advanced web development & backend concepts**
+- 💡 Interested in **Web Applications, UI Design, and Problem Solving**
+- 🧠 Comfortable with **HTML, CSS**, and basics of **JavaScript & jQuery**
+- 🔍 Exploring **Python, C, and C++**
+- 🎯 Goal: Become a **full-stack web developer**
+
+---
+
+## 🛠️ Skills & Technologies
+
+### 🌐 Web Development
+- HTML5  
+- CSS3  
+- JavaScript (Basic)  
+- jQuery (Basic)
+
+### 💻 Programming Languages
+- Python  
+- C  
+- C++
+
+### 🔧 Tools
+- Git & GitHub  
+- VS Code  
+
+---
+
+## 📊 GitHub Stats
+
+![Jenish's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jenish555555&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jenish555555&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+
+Feel free to connect with me:
+
+- 🐙 **GitHub:** https://github.com/Jenish555555  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/jenish-tamang  
+- 📧 **Email:** jenishlama5595@example.com  
+- 🌐 **Portfolio (Coming Soon)**
+
+---
+
+## ⚡ Fun Fact
+I love learning new technologies and improving my projects step by step 🚀
